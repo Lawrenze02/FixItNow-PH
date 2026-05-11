@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixItNow PH | Trusted Gadget Repair</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #10609b; /* Brand Blue */
+            --accent-orange: #f59e0b; /* Brand Orange */
+            --text-dark: #1f2937;
+            --bg-light: #f9fafb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-dark);
+            scroll-behavior: smooth;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary-blue);
+            font-weight: 800;
+            font-size: 1.4rem;
+        }
+
+        .nav-brand img {
+            height: 45px;
+            width: auto;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 2rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0, 30, 60, 0.7), rgba(0, 30, 60, 0.7)), 
+                        url('https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 5%;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            max-width: 900px;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            background: var(--accent-orange);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4);
+        }
+
+        /* --- Mission Section --- */
+        .mission-section {
+            padding: 100px 5%;
+            background: white;
+            text-align: center;
+        }
+
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .mission-card {
+            padding: 40px;
+            background: var(--bg-light);
+            border-radius: 15px;
+            border-bottom: 4px solid var(--primary-blue);
+        }
+
+        .mission-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        /* --- Why Us Section --- */
+        .why-us {
+            padding: 100px 5%;
+            background: #f0f4f8;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .why-us-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .why-us-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .why-us-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .why-us h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .why-us p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #4b5563;
+        }
+
+        /* --- Features Section --- */
+        .features {
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        .features h2 { margin-bottom: 50px; font-size: 2.2rem; }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-item {
+            padding: 20px;
+        }
+
+        .feature-item h4 {
+            margin: 15px 0;
+            font-size: 1.25rem;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #111827;
+            color: white;
+            padding: 60px 5% 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            height: 60px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .why-us { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="nav-brand">
+            <img src="fixitnowph_logo.jpg" alt="FixItNow PH Logo">
+            <span>FixItNow PH</span>
+        </a>
+        <div class="nav-links">
+            <a href="#mission">Our Mission</a>
+            <a href="#why-us">Our Story</a>
+            <a href="#features">Services</a>
+            <a href="#" class="btn" style="padding: 10px 20px;">Download App</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>The fastest way to get your gadgets fixed.</h1>
+        <p>A smart application that connects users to verified gadget technicians for fast, transparent, and reliable repair services.</p>
+        <a href="#why-us" class="btn">Learn More</a>
+    </header>
+
+    <section id="mission" class="mission-section">
+        <h2>Driving Technical Accountability</h2>
+        <div class="mission-grid">
+            <div class="mission-card">
+                <h3>Our Mission</h3>
+                <p>To develop and maintain a seamless digital marketplace that connects device owners with carefully vetted, reliable technicians, ensuring transparent pricing, efficient turnaround times, and a verified standard of service excellence.</p>
+            </div>
+            <div class="mission-card">
+                <h3>Our Vision</h3>
+                <p>To become the premier and most trusted ecosystem for gadget maintenance in the Philippines, fostering a new culture of technical accountability and extending the life of technology for a more sustainable future.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="why-us">
+        <div class="why-us-image">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Technician working on a laptop">
+        </div>
+        <div class="why-us-content">
+            <h2>Why Choose FixItNow PH?</h2>
+            <p><strong>Born from Frustration:</strong> Our story began when a teammate dropped a laptop right before a deadline We faced sketchy groups, "PM for price" runarounds, and long waits just for a diagnosis.</p>
+            <p><strong>Built by Experts:</strong> As IT students, we know how systems should work. We built this to eliminate the anxiety and uncertainty of gadget repair by restoring trust and convenience.</p>
+            <p><strong>Your Peace of Mind:</strong> We provide vetted pros, upfront pricing, and real-time tracking to ensure you get your device back on time at a fair price.</p>
+            <a href="#features" class="btn">See Features</a>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Features Designed for You</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <h4>✅ Verified Technicians</h4>
+                <p>Connect with reliable experts who meet a verified standard of service excellence.</p>
+            </div>
+            <div class="feature-item">
+                <h4>✅ Transparent Pricing</h4>
+                <p>Market-aligned pricing ensures you never deal with inconsistent quotes again.</p>
+            </div>
+            <div class="feature-item">
+                <h4>✅ Guaranteed Turnaround</h4>
+                <p>Scheduled repairs with service agreements so your gadget is fixed when promised.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <img src="fixitnowph_logo.jpg" alt="FixItNow PH Logo" class="footer-logo">
+        <p>Restoring trust and convenience to the tech maintenance experience.</p>
+        <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.6;">&copy; 2026 FixItNow PH. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
